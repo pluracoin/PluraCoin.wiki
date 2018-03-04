@@ -12,7 +12,7 @@ To start using RPC wallet you must first generate a container. Container file is
 
 To generate a new container you should run the following command:
 
-```$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container```
+*'''$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container'''
 or shorter way
 ```$ ./walletd -w <mycontainer> -p <mypass> -g```
 
