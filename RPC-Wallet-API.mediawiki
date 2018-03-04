@@ -199,7 +199,7 @@ Return value example:
    'id':'test',
    'result':{  
       'spendSecretKey':'8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300'
-      'spendPublicKey':'8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300'
+      'spendPublicKey':'5056bef4d9dcaa2cbe73ad0273d68c9f57bcdb019a5ead5dc78691b7454cc30f'
    }
  }
 ```
@@ -245,7 +245,7 @@ Output example:
    'result':{  
       'addresses':[  
          'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2',
-         'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
+         'Pv7naGZ8w5n5DD5gcT8YMh74jigANb2xeTHREBs4YZq678bXGAK6oS2hfGZzyGjT9a5oHNw55ZzbJVsP5savSpNS2qNWTSQjd'
       ]
    }
  }
