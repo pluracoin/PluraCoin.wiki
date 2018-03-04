@@ -1,11 +1,14 @@
-PluraCoin RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for PluraCoin payment operations and address management. 
+PluraCoin RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for PluraCoin payment operations and address management.
+
 PluraCoin RPC Wallet allows you to accept incoming payments, generate an address for each user via PluraCoin RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
 
 == Download PluraCoin RPC Wallet ==
- 
-To start integration process you should first download PluraCoin RPC Wallet, you can find it here: ```https://pluracoin.org/downloads```
 
-You may also build RPC Wallet from source code: https://github.com/pluracoin/pluracoin/
+To start integration process you should first download PluraCoin RPC Wallet, you can find it here: 
+ https://pluracoin.org/downloads
+
+You may also build RPC Wallet from source code:
+ https://github.com/pluracoin/pluracoin/
 
 == Generate a new wallet ==
 
@@ -13,12 +16,12 @@ To start using RPC wallet you must first generate a container. Container file is
 
 To generate a new container you should run the following command:
 
-`$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container`
-`or shorter way`
-`$ ./walletd -w <mycontainer> -p <mypass> -g`
+ $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container
+or shorter way
+ $ ./walletd -w <mycontainer> -p <mypass> -g
 
 where: 
-* ```<mycontainer>``` or ```w``` is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
+* ' <mycontainer>' or ' w' is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
 * ```<mypass>``` or ```p``` is a secret password for the new wallet file. Whichever you like;
 * ```--generate-container``` or ```g``` option tells RPC wallet to generate container file and exit.
 
