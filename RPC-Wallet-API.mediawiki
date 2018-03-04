@@ -176,7 +176,7 @@ Output:
 | spendPublicKey
 | Public spend key
 | string
-| 8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300
+| 5056bef4d9dcaa2cbe73ad0273d68c9f57bcdb019a5ead5dc78691b7454cc30f
 |}
 
 
