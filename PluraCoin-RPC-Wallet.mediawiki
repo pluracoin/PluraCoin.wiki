@@ -1,8 +1,9 @@
-PluraCoin RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for PluraCoin payment operations and address management. PluraCoin RPC Wallet allows you to accept incoming payments, generate an address for each user via PluraCoin RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
+PluraCoin RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for PluraCoin payment operations and address management. 
+PluraCoin RPC Wallet allows you to accept incoming payments, generate an address for each user via PluraCoin RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
 
 == Download PluraCoin RPC Wallet ==
  
-To start integration process you should first download PluraCoin RPC Wallet, you can find it here: https://pluracoin.org/downloads
+To start integration process you should first download PluraCoin RPC Wallet, you can find it here: ```https://pluracoin.org/downloads```
 
 You may also build RPC Wallet from source code: https://github.com/pluracoin/pluracoin/
 
@@ -12,9 +13,9 @@ To start using RPC wallet you must first generate a container. Container file is
 
 To generate a new container you should run the following command:
 
-*'''$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container'''
-or shorter way
-```$ ./walletd -w <mycontainer> -p <mypass> -g```
+`$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container`
+`or shorter way`
+`$ ./walletd -w <mycontainer> -p <mypass> -g`
 
 where: 
 * ```<mycontainer>``` or ```w``` is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
@@ -25,7 +26,7 @@ Note: if ```<mycontainer>``` exists PluraCoin RPC Wallet will show you the notif
 
 If the operation was successful you will get a corresponding message with your new PluraCoin address. At the same time PluraCoin RPC Wallet will save your container on the local disk (in the same folder where PluraCoin RPC Wallet is located) and shut down.
 
-== Start PluraCoin RPC Wallet ==
+**== Start PluraCoin RPC Wallet ==**
 
 There are two ways to start PluraCoin RPC Wallet: 
 
@@ -40,7 +41,7 @@ Default PluraCoin daemon ports are 19213 and 19214.
 
 Use the following command to start PluraCoin RPC Wallet with a remote connection: 
 
-$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=19213
+ $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=19213
 
 Note: PluraCoin daemon (PluraCoind) should be running at the moment RPC wallet is starting in a remote connection mode.
 
