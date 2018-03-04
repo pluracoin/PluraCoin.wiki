@@ -21,15 +21,15 @@ or shorter way
  $ ./walletd -w <mycontainer> -p <mypass> -g
 
 where: 
-* ' <mycontainer>' or ' w' is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
-* ```<mypass>``` or ```p``` is a secret password for the new wallet file. Whichever you like;
-* ```--generate-container``` or ```g``` option tells RPC wallet to generate container file and exit.
+* <mycontainer> or is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
+* <mypass> is a secret password for the new wallet file. Whichever you like;
+* --generate-container option tells RPC wallet to generate container file and exit.
 
-Note: if ```<mycontainer>``` exists PluraCoin RPC Wallet will show you the notification and will ask you to provide a different name.
+Note: if <mycontainer> exists PluraCoin RPC Wallet will show you the notification and will ask you to provide a different name.
 
 If the operation was successful you will get a corresponding message with your new PluraCoin address. At the same time PluraCoin RPC Wallet will save your container on the local disk (in the same folder where PluraCoin RPC Wallet is located) and shut down.
 
-**== Start PluraCoin RPC Wallet ==**
+== Start PluraCoin RPC Wallet ==
 
 There are two ways to start PluraCoin RPC Wallet: 
 
@@ -44,7 +44,7 @@ Default PluraCoin daemon ports are 19213 and 19214.
 
 Use the following command to start PluraCoin RPC Wallet with a remote connection: 
 
- $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=19213
+$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=19213
 
 Note: PluraCoin daemon (PluraCoind) should be running at the moment RPC wallet is starting in a remote connection mode.
 
