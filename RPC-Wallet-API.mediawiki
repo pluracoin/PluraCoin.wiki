@@ -4,12 +4,16 @@ More on how to start and operate PluraCoin RPC Wallet can be found here: [[Plura
 
 To make a JSON PRC request to your PluraCoin RPC Wallet you should use POST request that looks like this: 
 ```
- http://<service address>:<service port>/json_rpc
+ http://service_address:service_port/json_rpc
 ```
 Where: 
-* <service address> is an IP of PluraCoin RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
-* <service port> is PluraCoin RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
+* service_address - is an IP of PluraCoin RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
+* service_port - is PluraCoin RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
+Example:
+```
+ http://127.0.0.1:8070/json_rpc
+```
 
 ==Reset==
 
@@ -29,7 +33,7 @@ Input.
 | align="center" | No
 | Private view key
 | string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+| 94f504333ac8371393b982da6f782780519ce7278aef147b3ce3e0225cabff07
 |}
 
 
@@ -43,7 +47,7 @@ Input value example:
 ```
  {  
    'params':{  
-      'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+      'viewSecretKey':'94f504333ac8371393b982da6f782780519ce7278aef147b3ce3e0225cabff07'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -109,7 +113,7 @@ Output:
 | viewSecretKey
 | Private view key
 | string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+| 94f504333ac8371393b982da6f782780519ce7278aef147b3ce3e0225cabff07
 |}
 
 
@@ -130,7 +134,7 @@ Return value example:
    'jsonrpc':'2.0',
    'id':'test',
    'result':{  
-      'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+      'viewSecretKey':'94f504333ac8371393b982da6f782780519ce7278aef147b3ce3e0225cabff07'
    }
  }
 ```
@@ -151,7 +155,7 @@ Return value example:
 | Yes
 | Valid and existing in this container address
 | string
-| KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
+| Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2
 |}
 
 
@@ -167,12 +171,12 @@ Output:
 | spendSecretKey
 | Private spend key
 | string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+| 8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300
 |-
 | spendPublicKey
 | Public spend key
 | string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+| 8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300
 |}
 
 
@@ -180,7 +184,7 @@ Input Example:
 ```
  {  
    'params':{  
-      'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+      'address':'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -194,8 +198,8 @@ Return value example:
    'jsonrpc':'2.0',
    'id':'test',
    'result':{  
-      'spendSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
-      'spendPublicKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+      'spendSecretKey':'8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300'
+      'spendPublicKey':'8872647995d01bd5795474644a04714c03da9e0fbb920d4fd108184a7042f300'
    }
  }
 ```
@@ -240,8 +244,8 @@ Output example:
    'id':'test',
    'result':{  
       'addresses':[  
-         'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt',
-         'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+         'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2',
+         'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
       ]
    }
  }
@@ -290,7 +294,7 @@ Output:
 | address
 | Created address
 | string
-| KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
+| Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2
 |}
 
 
@@ -310,7 +314,7 @@ Output value example:
    'jsonrpc':'2.0',
    'id':'test',
    'result':{  
-      'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+      'address':'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
    }
  }
 ```
@@ -333,7 +337,7 @@ Input:
 | align="center" | Yes
 | An address to be deleted.
 | align="center" | string
-| KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
+| Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2
 |}
 
 
@@ -346,7 +350,7 @@ Input example:
 ```
  {  
    'params':{  
-      'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+      'address':'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -384,7 +388,7 @@ Input:
 | align="center" | No
 | Valid and existing address in this particular wallet
 | align="center" | string
-| align="center" | KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
+| align="center" | Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2
 |}
 
 
@@ -412,7 +416,7 @@ Input example:
 ```
  {  
    'params':{  
-      'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+      'address':'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -531,7 +535,7 @@ Input:
 | align="center" | No
 | Array of strings, where each string is an address
 | align="center" | array
-| align="center" | KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
+| align="center" | Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2
 |-
 | align="center" | blockHash
 | align="center" | '''Only one of these parameters (blockHash or firstBlockIndex) is allowed.''' 
@@ -589,7 +593,7 @@ Input example:
       'blockCount':100,
       'firstBlockIndex':0,
       'addresses':[  
-         'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+         'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2'
       ]
    },
    'jsonrpc':'2.0',
@@ -707,9 +711,9 @@ Input example:
       'blockCount':1000,
       'firstBlockIndex':1,
       'addresses':[  
-         'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt',
-         'KegWNCZv8CQ5YoUZFLAUpxQhHt9FAo5KhXBEaHGTeaDD1t5ZZsKoEMQ8sgUMcyKbwpFJGaaY73Bwf3bUXVLsgAZa7nCv85k',
-         'KiQ5AonXm7saDTsNEi9uJsb5HswnafrsVLn2vWT1PGGTi1KFbJypdqs7xWrdU54ieXcdQtiV1bDAcVZjYjwFg41v9v7x869'
+         'Pv9XqvHdgddTUHAUZD8X7t13aEuGN6a4AFKuJoCuy5qwantWt4L3qsv8aXypBSjPeLUmioWJ6SKFnU2B3ix4u1Yq2bXxxshY2',
+         'Pv7o9qR56JygibkZBspB1MaGYrFG3FihYQ2sir65mnn3EWbKTLwn6scNEiLwuUQkwr1j9DoVg2FBsBBoA63QzEFR2T1CshFt3',
+         'Pv7UigN4yuGh89nRTZMnXPWgBP6spct667yGgHBz7tBe48sysEK87f1RbYaBfV55iUd8LUMouAYokGoMBi98Lsmm12EaEybZp'
       ],
       paymentId:'somePaymentId'
    },
@@ -741,7 +745,7 @@ Output example:
                      {  
                         'amount':70368475742208,
                         'type':0,
-                        'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+                        'address':'Pv7UigN4yuGh89nRTZMnXPWgBP6spct667yGgHBz7tBe48sysEK87f1RbYaBfV55iUd8LUMouAYokGoMBi98Lsmm12EaEybZp'
                      }
                   ],
                   'paymentId':'',
@@ -765,7 +769,7 @@ Output example:
                      {  
                         'amount':70368207307776,
                         'type':0,
-                        'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
+                        'address':'Pv7UigN4yuGh89nRTZMnXPWgBP6spct667yGgHBz7tBe48sysEK87f1RbYaBfV55iUd8LUMouAYokGoMBi98Lsmm12EaEybZp'
                      }
                   ],
                   'paymentId':'',
@@ -826,9 +830,9 @@ Input example:
  {  
    'params':{  
       'addresses':[  
-         'KdbDPifEfmQDZAxMxjrkbPPLHtwv1ezGr2GRB3P377ecToxGkrTFTe2EEjAKbhPqA61FPTi14UpkMVMh2pn1et1y8PdDwn4',
-         'KfBV6ryfQdrNFhQ3pwnWw21mKomejKpdVj8diVdu5nAdYh7vft5JcMHjMshEcAqAJGaUSmDvTPKTtSWyGxc52R1c4JFVKUP',
-         'KdA226MT2R3CtZH6oVHVQJ3J1j6HS7ircHNrJMvSb3tRTqnGEBjqojdUHzPKRigkjecw1iwW15qRp4bWvV2dTuz8QNMdAU8'
+         'Pv7UigN4yuGh89nRTZMnXPWgBP6spct667yGgHBz7tBe48sysEK87f1RbYaBfV55iUd8LUMouAYokGoMBi98Lsmm12EaEybZp',
+         'Pv8Nv5VCcKnbS58m4MW7hvAKuJr77AjU7AmKGPJKY4qq3pa7Y5ugddT6f73PKWW8twFvdWr4ngCGdVCMCPcn33fy1muRysrfR',
+         'Pv8JzDnA6ftLQUR4kqNHZ64HGnwaegTNfcfDyzPmZA8GWrggqAY4kfN3NFAYP94yu3isTZCZ75bUh7kCYN7JssMc1CCrC5QMn'
       ]
    },
    'jsonrpc':'2.0',
@@ -933,17 +937,17 @@ Output example:
             {  
                'amount':123456,
                'type':0,
-               'address':'KiQxu9U3F7vdGggu4NQ3CKDhk59vMQyMaFbLtu7TU4TdUkNtuJufqpo67r2e5j5p44SBsBBygaRdmeB4gwH9CF1C3zufGWd'
+               'address':'Pv8JzDnA6ftLQUR4kqNHZ64HGnwaegTNfcfDyzPmZA8GWrggqAY4kfN3NFAYP94yu3isTZCZ75bUh7kCYN7JssMc1CCrC5QMn'
             },
             {  
                'amount':234567,
                'type':0,
-               'address':'KccShmn49D4JZED1g4CM98RpszuMbbDEaYNVpCWjUkDuWPVpo8EEUHaReKeHBmpoNdTENs841QUBRNitFHD7W29oDVfV9ze'
+               'address':'Pv88GEgmPwDGwxM2j1FRNdSB2JxuuaGba4fjo3Vp7HcS18DqsH5Pnv4Gk6i51SPrvtCC3x4D8h72sPn8fbDZGgTU1Hjd5xRZW'
             },
             {  
                'amount':345678,
                'type':0,
-               'address':'KfCPBzzR28edvZqLv6t8XVY98jeK6YEjS3birBPTHjY1hXSFM5k5pjUNSur6UhbP8EaqhZ69PVJF991KqCtYFox7NUSvcjw'
+               'address':'Pv7naGZ8w5n5DD5gcT8YMh74jigANb2xeTHREBs4YZq678bXGAK6oS2hfGZzyGjT9a5oHNw55ZzbJVsP5savSpNS2qNWTSQjd'
             }
          ],
          'paymentId':'',
