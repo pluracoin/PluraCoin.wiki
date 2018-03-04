@@ -17,11 +17,11 @@ or shorter way
 $ ./walletd -w <mycontainer> -p <mypass> -g
 
 where: 
-* '''<mycontainer>''' or ```w``` is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
-* '''<mypass>''' or ```p``` is a secret password for the new wallet file. Whichever you like;
-* '''--generate-container''' or ```g``` option tells RPC wallet to generate container file and exit.
+* ```<mycontainer>``` or ```w``` is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
+* ```<mypass>``` or ```p``` is a secret password for the new wallet file. Whichever you like;
+* ```--generate-container``` or ```g``` option tells RPC wallet to generate container file and exit.
 
-Note: if '''<mycontainer>''' exists PluraCoin RPC Wallet will show you the notification and will ask you to provide a different name.
+Note: if ```<mycontainer>``` exists PluraCoin RPC Wallet will show you the notification and will ask you to provide a different name.
 
 If the operation was successful you will get a corresponding message with your new PluraCoin address. At the same time PluraCoin RPC Wallet will save your container on the local disk (in the same folder where PluraCoin RPC Wallet is located) and shut down.
 
@@ -93,12 +93,12 @@ Please note, PluraCoin RPC Wallet config file may consist only of these options:
 | --daemon-port=19213
 |-
 | container-file
-| '''Mandatory'''. Your container's file name
+| ```Mandatory```. Your container's file name
 | container-file = mycontainer
 | --container-file=mycontainer
 |-
 | container-password
-| '''Mandatory'''. Your container's password
+| ```Mandatory```. Your container's password
 | container-password = mypassword
 | --container-password=mypassword
 |- 
@@ -152,9 +152,9 @@ Note: "container-file" and "log-file" options are relative to "server-root". "se
 
 PluraCoin RPC wallet can be started in both daemon and console modes. 
 
-* '''Daemon mode''' - PluraCoin RPC Wallet is launched in the background, while you can continue to work with a console window. 
+* ```Daemon mode``` - PluraCoin RPC Wallet is launched in the background, while you can continue to work with a console window. 
 
-* '''Console mode''' - PluraCoin RPC Wallet is launched and prints log messages on the screen.
+* ```Console mode``` - PluraCoin RPC Wallet is launched and prints log messages on the screen.
 
 PluraCoin RPC wallet starts in console mode by default.
 
