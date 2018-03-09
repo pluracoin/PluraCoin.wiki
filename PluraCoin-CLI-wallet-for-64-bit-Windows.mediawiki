@@ -1,0 +1,72 @@
+= PluraCoin CLI Wallet =
+
+== Step 1 - Run daemon and synchronize with the network ==
+
+Run pluracoind.exe and wait for network to synchronize.
+
+When you are synchronized with the network you should see green message like
+ 2018-Mar-09 11:02:47.730070 INFO    [88.198.105.197:19213 OUT] SYNCHRONIZED OK
+
+Now it's time to run your wallet
+
+
+== Step 2 - Launch wallet ==
+Run simplewallet.exe to launch your wallet.
+You can send and receive funds with your wallet.
+
+To create brand new wallet select 
+ G - generate new wallet
+
+Add the name of your wallet like `plurawallet` or whatever you want.
+Then add a long password. Remember about complex passwords - use 8+ characters 
+including numbers, uppercase/lowercase and special symbols like *#.? etc.
+
+A new wallet will be generated.
+
+!!! IMPORTANT !!!
+
+Write down the mnemonic seed of you wallet (25 words generated on the first run 
+of the wallet).
+
+Mnemonic seed looks like (sample):
+
+ lemon fictional dash dynamite haunted dejected rarest unquoted sneeze inwardly reunion justice nugget pests bogeys ashtray afoot batch load cupcake upcoming malady yoyo zapped dynamite
+
+This seed can be used to recreate lost wallet from the blockchain. So keep it 
+like a password to your bank account. Anybody with your mnemonic seed can restore
+the wallet thus steal your funds!
+
+Optional: you can export your private keys from the wallet. They can be used to
+recreate wallet too.
+Write command `export_keys` to the command line and copy the keys out.
+
+Keys looks like (sample):
+ Spend secret key: 3a5212d1babf2d98927fc3a21e978c8b3d5a24234e9e97d2bc9b3bf97b392503
+ View secret key: 1396ba033b04afe2e034159427b774985ec31bb0ad8fefd49a99a18552526c04
+ Private keys: 
+ Pv991wECcdfcEaYPW7jUTtC7hVURkfJ7qLC6C7uaRw64X8xDdN3xmybjh37xLYxkd8E7XX9F2BsyFGHVmJSuzpdH7bgJN8mQ1B48dLUejQP4QNQWTDHyn2dojSPskw3rqTtt7D4eiFLht9RWRKNgUU1NNrLW7vqswHx6Jh7f4BeUk9HB1vnqBn86F
+
+
+== How to restore wallet from mnemonic seed ==
+
+Optionally, you can recreate your paper wallet from the mnemonic seed.
+
+Start wallet:
+
+ simplewallet.exe --restore-deterministic-wallet
+
+Then choose
+
+ O - open wallet
+
+Add the new wallet name and its password.
+
+Then add your mnemonic seed.
+
+If your mnemocni seed is correct your wallet will be recreated and will synchronize 
+its balance from the network.
+
+
+== Wallet commands ==
+
+Write `help` to the command line of the opened wallet to get this list of available commands.
