@@ -1,5 +1,3 @@
-=Run pluracoind daemon as a service =
-
 You should run the service under your sudo user, for example user `pluracoin`
 
  su - pluracoin
