@@ -20,4 +20,9 @@ Sample:
 `curl -s -X POST http://127.0.0.1:19201/unbanip -d '{"jsonrpc":"2.0","ip":"8.7.6.5"}' -H 'Content-Type: application/json'`
 
 **getbannedips**
+
 Returns list of banned hosts
+
+Sample:
+
+_curl -s -X POST http://127.0.0.1:1921/getbannedips -d '{"jsonrpc":"2.0"}' -H 'Content-Type: application/json'_
