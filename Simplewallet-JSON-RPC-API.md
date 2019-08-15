@@ -1,7 +1,13 @@
 To start wallet JSON RPC API server you should specify a port on which server binds (additionally to standard wallet's arguments). You can choose any free port. To do that execute the following command from the command line:
 ```
- simplewallet --wallet-file=example_wallet.bin --pass=12345 --rpc-bind-port=8070
+ simplewallet --wallet-file=example_wallet --pass=12345 --rpc-bind-port=8070
 ```
+If you want to run `simplewallet` on the background try:
+
+```
+nohup simplewallet --wallet-file=example_wallet --pass=12345 --rpc-bind-port=8070 > /dev/null 2>&1 &
+```
+
 Having done that you're ready to operate with the wallet through the following API URLs (e.g., your IP address is 151.101.65.121):
 ```
  http://151.101.65.121:8070/json_rpc
